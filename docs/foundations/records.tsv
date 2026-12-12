@@ -1,0 +1,293 @@
+structure	field	kind	formula	nested	source	line
+Aquinas.CharityAndAlms.Distribution	first	data	ℕ		Scholasticism/Aquinas/CharityAndAlms.lean	105
+Aquinas.CharityAndAlms.Distribution	second	data	ℕ		Scholasticism/Aquinas/CharityAndAlms.lean	105
+Aquinas.ConsentMaterialInequalityAndCulpabilityDisputed.UnequalTransaction	unequal	data	Bool		Scholasticism/Aquinas/ConsentMaterialInequalityAndCulpabilityDisputed.lean	64
+Aquinas.ConsentMaterialInequalityAndCulpabilityDisputed.UnequalTransaction	agentIntendsInequality	data	Bool		Scholasticism/Aquinas/ConsentMaterialInequalityAndCulpabilityDisputed.lean	64
+Aquinas.ConsentMaterialInequalityAndCulpabilityDisputed.UnequalTransaction	recipientConsents	data	Bool		Scholasticism/Aquinas/ConsentMaterialInequalityAndCulpabilityDisputed.lean	64
+Aquinas.ContinenceAndWill.Deliberation	seesReasonToResist	data	Bool		Scholasticism/Aquinas/ContinenceAndWill.lean	25
+Aquinas.ContinenceAndWill.Deliberation	contraryAppetite	data	Bool		Scholasticism/Aquinas/ContinenceAndWill.lean	25
+Aquinas.ContinenceAndWill.Deliberation	choosesResistance	data	Bool		Scholasticism/Aquinas/ContinenceAndWill.lean	25
+Aquinas.ExecutionConsequencesAndMoralUnity.VolitionRecord	occasions	data	ℕ		Scholasticism/Aquinas/ExecutionConsequencesAndMoralUnity.lean	21
+Aquinas.ExecutionConsequencesAndMoralUnity.VolitionRecord	duration	data	ℕ		Scholasticism/Aquinas/ExecutionConsequencesAndMoralUnity.lean	21
+Aquinas.ExecutionConsequencesAndMoralUnity.VolitionRecord	intensity	data	ℕ		Scholasticism/Aquinas/ExecutionConsequencesAndMoralUnity.lean	21
+Aquinas.HopeAndFear.Fear	penalty	data	Prop		Scholasticism/Aquinas/HopeAndFear.lean	21
+Aquinas.HopeAndFear.Fear	offense	data	Prop		Scholasticism/Aquinas/HopeAndFear.lean	21
+Aquinas.HopeAndItsObject.Prospect	good	data	Good → Prop		Scholasticism/Aquinas/HopeAndItsObject.lean	8
+Aquinas.HopeAndItsObject.Prospect	future	data	Good → Prop		Scholasticism/Aquinas/HopeAndItsObject.lean	8
+Aquinas.HopeAndItsObject.Prospect	arduous	data	Good → Prop		Scholasticism/Aquinas/HopeAndItsObject.lean	8
+Aquinas.HopeAndItsObject.Prospect	possible	data	Good → Prop		Scholasticism/Aquinas/HopeAndItsObject.lean	8
+Aquinas.IntendedEffectsNonretaliationAndDueCareDisputed.CircumstancesOfAccident	lawfulUndertaking	data	Bool		Scholasticism/Aquinas/IntendedEffectsNonretaliationAndDueCareDisputed.lean	166
+Aquinas.IntendedEffectsNonretaliationAndDueCareDisputed.CircumstancesOfAccident	exercisedDueCare	data	Bool		Scholasticism/Aquinas/IntendedEffectsNonretaliationAndDueCareDisputed.lean	166
+Aquinas.JusticeAndAnnexedVirtues.Debt	towardAnother	data	Prop		Scholasticism/Aquinas/JusticeAndAnnexedVirtues.lean	6
+Aquinas.JusticeAndAnnexedVirtues.Debt	equivalentReturn	data	Prop		Scholasticism/Aquinas/JusticeAndAnnexedVirtues.lean	6
+Aquinas.JusticeAndAnnexedVirtues.Debt	legallyDue	data	Prop		Scholasticism/Aquinas/JusticeAndAnnexedVirtues.lean	6
+Aquinas.JusticeAndJudgment.Judgment	justDisposition	data	Prop		Scholasticism/Aquinas/JusticeAndJudgment.lean	17
+Aquinas.JusticeAndJudgment.Judgment	authority	data	Prop		Scholasticism/Aquinas/JusticeAndJudgment.lean	17
+Aquinas.JusticeAndJudgment.Judgment	soundReason	data	Prop		Scholasticism/Aquinas/JusticeAndJudgment.lean	17
+Aquinas.KindsAndObjectsOfSexualWrong.CaseFeatures	forcibleTaking	data	Bool		Scholasticism/Aquinas/KindsAndObjectsOfSexualWrong.lean	67
+Aquinas.KindsAndObjectsOfSexualWrong.CaseFeatures	guardedStatusViolation	data	Bool		Scholasticism/Aquinas/KindsAndObjectsOfSexualWrong.lean	67
+Aquinas.LyingAndSignification.Assertion	fact	data	Bool		Scholasticism/Aquinas/LyingAndSignification.lean	6
+Aquinas.LyingAndSignification.Assertion	belief	data	Bool		Scholasticism/Aquinas/LyingAndSignification.lean	6
+Aquinas.LyingAndSignification.Assertion	asserted	data	Bool		Scholasticism/Aquinas/LyingAndSignification.lean	6
+Aquinas.MoralHabitGrowth.Mastery	knows	data	Claim → Prop		Scholasticism/Aquinas/MoralHabitGrowth.lean	7
+Aquinas.MoralHabitGrowth.Mastery	readiness	data	ℕ		Scholasticism/Aquinas/MoralHabitGrowth.lean	7
+Aquinas.MoralLaw.Ordinance	rational	data	Prop		Scholasticism/Aquinas/MoralLaw.lean	37
+Aquinas.MoralLaw.Ordinance	forCommonGood	data	Prop		Scholasticism/Aquinas/MoralLaw.lean	37
+Aquinas.MoralLaw.Ordinance	byCustodian	data	Prop		Scholasticism/Aquinas/MoralLaw.lean	37
+Aquinas.MoralLaw.Ordinance	promulgated	data	Prop		Scholasticism/Aquinas/MoralLaw.lean	37
+Aquinas.MoralOriginalDisorder.Instance	bearer	data	Person		Scholasticism/Aquinas/MoralOriginalDisorder.lean	16
+Aquinas.MoralSorrowRemedies.Account	pleasant	data	Occasion → Prop		Scholasticism/Aquinas/MoralSorrowRemedies.lean	7
+Aquinas.MoralSorrowRemedies.Account	repose	data	Occasion → Prop		Scholasticism/Aquinas/MoralSorrowRemedies.lean	7
+Aquinas.MoralSorrowRemedies.Account	relievesSorrow	data	Occasion → Prop		Scholasticism/Aquinas/MoralSorrowRemedies.lean	7
+Aquinas.MoralSorrowRemedies.Account	restInGood	law	∀ (x : Occasion), pleasant x → repose x		Scholasticism/Aquinas/MoralSorrowRemedies.lean	7
+Aquinas.MoralSorrowRemedies.Account	restAgainstFatigue	law	∀ (x : Occasion), repose x → relievesSorrow x		Scholasticism/Aquinas/MoralSorrowRemedies.lean	7
+Aquinas.Prima.Composition	body	data	Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	matter	data	Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	potential	data	Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	quantitative	data	Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	substance	data	E		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	essence	data	E		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	actOfBeing	data	E		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	selfGivesBeing	data	Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	efficient	data	E → Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	species	data	G → Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	principleByReduction	data	G → Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	extendsBeyond	data	G → Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	accident	data	E → Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	partOf	data	E → Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.Prima.Composition	actsThroughAnother	data	Prop		Scholasticism/Aquinas/Simplicity.lean	7
+Aquinas.PrudenceInAction.PracticalProcess	counselled	data	Prop		Scholasticism/Aquinas/PrudenceInAction.lean	80
+Aquinas.PrudenceInAction.PracticalProcess	judged	data	Prop		Scholasticism/Aquinas/PrudenceInAction.lean	80
+Aquinas.PrudenceInAction.PracticalProcess	commanded	data	Prop		Scholasticism/Aquinas/PrudenceInAction.lean	80
+Aquinas.RightLawAndRelationsBetweenPersonsDisputed.JudicialVerdict	issuedByCourt	data	Bool		Scholasticism/Aquinas/RightLawAndRelationsBetweenPersonsDisputed.lean	42
+Aquinas.RightLawAndRelationsBetweenPersonsDisputed.JudicialVerdict	amountDue	data	ℕ		Scholasticism/Aquinas/RightLawAndRelationsBetweenPersonsDisputed.lean	42
+Aquinas.RightLawAndRelationsBetweenPersonsDisputed.JudicialVerdict	amountAwarded	data	ℕ		Scholasticism/Aquinas/RightLawAndRelationsBetweenPersonsDisputed.lean	42
+Aquinas.SpiritualGoodsAndSale.Transfer	amount	data	ℕ		Scholasticism/Aquinas/SpiritualGoodsAndSale.lean	19
+Aquinas.SpiritualGoodsAndSale.Transfer	ground	data	Aquinas.SpiritualGoodsAndSale.GroundOfPayment		Scholasticism/Aquinas/SpiritualGoodsAndSale.lean	19
+Aquinas.Supplement.CensureAssessment	properMotive	data	Bool		Scholasticism/Aquinas/SupplementGroundsForCensure.lean	102
+Aquinas.Supplement.CensureAssessment	nullifyingDefect	data	Bool		Scholasticism/Aquinas/SupplementGroundsForCensure.lean	102
+Aquinas.Supplement.CensureAssessment	correctOnFacts	data	Bool		Scholasticism/Aquinas/SupplementGroundsForCensure.lean	102
+Aquinas.Supplement.DatedMarriageAttempt	collateralDegree	data	ℕ		Scholasticism/Aquinas/SupplementKinshipLawAndTime.lean	249
+Aquinas.Supplement.DatedMarriageAttempt	prohibitedThroughAtContract	data	ℕ		Scholasticism/Aquinas/SupplementKinshipLawAndTime.lean	249
+Aquinas.Supplement.EvidenceOfConjugalConsent	expressed	data	Bool		Scholasticism/Aquinas/SupplementConsentAndOutwardEvidence.lean	53
+Aquinas.Supplement.EvidenceOfConjugalConsent	evidentFraud	data	Bool		Scholasticism/Aquinas/SupplementConsentAndOutwardEvidence.lean	53
+Aquinas.Supplement.HistoricalReleaseCase	ground	data	Aquinas.Supplement.HistoricalGroundOfCensure		Scholasticism/Aquinas/SupplementReleaseFromCensure.lean	155
+Aquinas.Supplement.HistoricalReleaseCase	canPardonParticipation	data	Bool		Scholasticism/Aquinas/SupplementReleaseFromCensure.lean	155
+Aquinas.Supplement.HistoricalReleaseCase	sentencingJudgeOrSuperior	data	Bool		Scholasticism/Aquinas/SupplementReleaseFromCensure.lean	155
+Aquinas.Supplement.HistoricalReleaseCase	ordinaryAuthorityByLaw	data	Bool		Scholasticism/Aquinas/SupplementReleaseFromCensure.lean	155
+Aquinas.Supplement.HistoricalReleaseCase	reservationApplies	data	Bool		Scholasticism/Aquinas/SupplementReleaseFromCensure.lean	155
+Aquinas.Supplement.HistoricalReleaseCase	hasReservedAuthority	data	Bool		Scholasticism/Aquinas/SupplementReleaseFromCensure.lean	155
+Aquinas.Supplement.HistoricalSpousalConsequences	bond	data	Bool		Scholasticism/Aquinas/SupplementSacramentalKinship.lean	68
+Aquinas.Supplement.HistoricalSpousalConsequences	mayRequest	data	Bool		Scholasticism/Aquinas/SupplementSacramentalKinship.lean	68
+Aquinas.Supplement.HistoricalSpousalConsequences	mustRespond	data	Bool		Scholasticism/Aquinas/SupplementSacramentalKinship.lean	68
+Aquinas.Supplement.KinshipAccount	maritalSteps	data	ℕ		Scholasticism/Aquinas/SupplementIteratedAffinity.lean	63
+Aquinas.Supplement.KinshipAccount	kinDegree	data	ℕ		Scholasticism/Aquinas/SupplementIteratedAffinity.lean	63
+Aquinas.Supplement.MeritOfAgents	executorInCharity	data	Prop		Scholasticism/Aquinas/SupplementAgentsAndSatisfaction.lean	59
+Aquinas.Supplement.MeritOfAgents	principalInCharity	data	Prop		Scholasticism/Aquinas/SupplementAgentsAndSatisfaction.lean	59
+Aquinas.Supplement.PaulineBondAssessment	earlierBondRemains	data	Bool		Scholasticism/Aquinas/SupplementPaulinePrivilegeAndBond.lean	72
+Aquinas.Supplement.PaulineBondAssessment	freeToContractElsewhere	data	Bool		Scholasticism/Aquinas/SupplementPaulinePrivilegeAndBond.lean	72
+Aquinas.Supplement.PaulineBondAssessment	resumeEarlierUnion	data	Bool		Scholasticism/Aquinas/SupplementPaulinePrivilegeAndBond.lean	72
+Aquinas.Supplement.RecognitionEvidence	laterMarriage	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	noAdultery	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	papalGrant	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	offeredToCourt	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	namedInWill	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	presentedWill	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	noOtherLawfulChild	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	petitionedPrince	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	publicOrThreeSignatures	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.RecognitionEvidence	namedWithoutQualification	data	Prop		Scholasticism/Aquinas/SupplementStatusAndMaintenance.lean	145
+Aquinas.Supplement.ReportedAdoptionEffects	office	data	Aquinas.Supplement.AuthorizingOffice		Scholasticism/Aquinas/SupplementAdoptionAndSuccession.lean	68
+Aquinas.Supplement.ReportedAdoptionEffects	adopteeMustBeIndependent	data	Bool		Scholasticism/Aquinas/SupplementAdoptionAndSuccession.lean	68
+Aquinas.Supplement.ReportedAdoptionEffects	transfersHouseholdPower	data	Bool		Scholasticism/Aquinas/SupplementAdoptionAndSuccession.lean	68
+Aquinas.Supplement.ReportedAdoptionEffects	succeedsIntestate	data	Bool		Scholasticism/Aquinas/SupplementAdoptionAndSuccession.lean	68
+Aquinas.Supplement.ReportedAdoptionEffects	protectedQuarter	data	Bool		Scholasticism/Aquinas/SupplementAdoptionAndSuccession.lean	68
+Aquinas.Supplement.SpiritualConditionAtAnointing	weakened	data	Bool		Scholasticism/Aquinas/SupplementEffectsOfAnointing.lean	56
+Aquinas.Supplement.SpiritualConditionAtAnointing	presentGuilt	data	Bool		Scholasticism/Aquinas/SupplementEffectsOfAnointing.lean	56
+Aquinas.Supplement.SpiritualConditionAtAnointing	acquiredHabit	data	Bool		Scholasticism/Aquinas/SupplementEffectsOfAnointing.lean	56
+Aquinas.Supplement.WorshipStatusInArticle	baptized	data	Bool		Scholasticism/Aquinas/SupplementDisparityAndNaturalMarriage.lean	96
+Aquinas.Supplement.WorshipStatusInArticle	professesOrthodoxBelief	data	Bool		Scholasticism/Aquinas/SupplementDisparityAndNaturalMarriage.lean	96
+Aquinas.TheGeometerWhoAlsoKnowsArithmetic.BodilyDispositions	humours	data	Bool		Scholasticism/Aquinas/TheGeometerWhoAlsoKnowsArithmetic.lean	8
+Aquinas.TheGeometerWhoAlsoKnowsArithmetic.BodilyDispositions	tissues	data	Bool		Scholasticism/Aquinas/TheGeometerWhoAlsoKnowsArithmetic.lean	8
+Aquinas.TheGeometerWhoAlsoKnowsArithmetic.BodilyDispositions	members	data	Bool		Scholasticism/Aquinas/TheGeometerWhoAlsoKnowsArithmetic.lean	8
+Aquinas.TheMeasureOfHealthAndTheStabilityOfKnowledge.Possession	root	data	Aquinas.TheMeasureOfHealthAndTheStabilityOfKnowledge.Root		Scholasticism/Aquinas/TheMeasureOfHealthAndTheStabilityOfKnowledge.lean	76
+Aquinas.TheMeasureOfHealthAndTheStabilityOfKnowledge.Possession	firmlyHeld	data	Bool		Scholasticism/Aquinas/TheMeasureOfHealthAndTheStabilityOfKnowledge.lean	76
+Aquinas.TheModeAndOrderOfNeighborLoveDisputed.LoveComparison	forDivineEnd	data	Bool		Scholasticism/Aquinas/TheModeAndOrderOfNeighborLoveDisputed.lean	42
+Aquinas.TheModeAndOrderOfNeighborLoveDisputed.LoveComparison	withinGood	data	Bool		Scholasticism/Aquinas/TheModeAndOrderOfNeighborLoveDisputed.lean	42
+Aquinas.TheModeAndOrderOfNeighborLoveDisputed.LoveComparison	forPersonsGood	data	Bool		Scholasticism/Aquinas/TheModeAndOrderOfNeighborLoveDisputed.lean	42
+Aquinas.TheModeAndOrderOfNeighborLoveDisputed.LoveComparison	intensity	data	ℕ		Scholasticism/Aquinas/TheModeAndOrderOfNeighborLoveDisputed.lean	42
+Suarez.Accidents.Comparison	present	data	Topic → Prop		Scholasticism/Suarez/AccidentsLIV.lean	163
+Suarez.Accidents.Comparison	sufficientFoundation	data	Topic → Topic → Prop		Scholasticism/Suarez/AccidentsLIV.lean	163
+Suarez.Accidents.Comparison	conceivedReference	data	Topic → Topic → Prop		Scholasticism/Suarez/AccidentsLIV.lean	163
+Suarez.Accidents.IntentionalActs	realUnderAccount	data	Object → Prop		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	presentsAsBeing	data	Act → Object → Prop		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	grasps	data	Act → Object → Prop		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	priorTo	data	Act → Act → Prop		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	likensTo	data	Act → Object → Object → Prop		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	senseAlone	data	Act → Prop		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	appetiteAsSuch	data	Act → Prop		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	borrowing	law	∀ (a : Act) (x : Object), presentsAsBeing a x → ¬realUnderAccount x → ∃ earlier model, priorTo earlier a ∧ grasps earlier model ∧ realUnderAccount model ∧ likensTo a x model		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	sense_limit	law	∀ (a : Act) (x model : Object), senseAlone a → ¬realUnderAccount x → ¬likensTo a x model		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Accidents.IntentionalActs	appetite_limit	law	∀ (a : Act) (x : Object), appetiteAsSuch a → ¬realUnderAccount x → ¬presentsAsBeing a x		Scholasticism/Suarez/AccidentsLIV.lean	188
+Suarez.Integrated.AccidentLaws	actual_real	law	∀ (x : α), W.existsHere x → W.canExist x		Scholasticism/Suarez/IntegratedAccidents.lean	12
+Suarez.Integrated.AccidentLaws	scope	law	Suarez.Adequate W.inScope W.canExist		Scholasticism/Suarez/IntegratedAccidents.lean	12
+Suarez.Integrated.AccidentLaws	intentional	law	∀ (x : α), W.isThoughtConstruct x ↔ presented x ∧ ¬W.canExist x		Scholasticism/Suarez/IntegratedAccidents.lean	12
+Suarez.Integrated.AccidentLaws	reception	law	∀ (f s : α), W.isBorneBy f s → W.existsHere f ∧ W.existsHere s ∧ ¬W.substance f ∧ apt f s		Scholasticism/Suarez/IntegratedAccidents.lean	12
+Suarez.Integrated.AccidentLaws	support	law	∀ (f s : α), W.isBorneBy f s → W.materiallySupports s f		Scholasticism/Suarez/IntegratedAccidents.lean	12
+Suarez.Integrated.AccidentLaws	material_dependence	law	∀ (f s : α), W.materiallySupports s f → W.dependsOn f s		Scholasticism/Suarez/IntegratedAccidents.lean	12
+Suarez.Integrated.Actions	source	data	Act → α		Scholasticism/Suarez/IntegratedCauses.lean	36
+Suarez.Integrated.Actions	effect	data	Act → α		Scholasticism/Suarez/IntegratedCauses.lean	36
+Suarez.Integrated.Actions	occurs	data	Act → Prop		Scholasticism/Suarez/IntegratedCauses.lean	36
+Suarez.Integrated.Actions	realizes	law	∀ (x e : α), w.produces x e ↔ ∃ a, occurs a ∧ source a = x ∧ effect a = e		Scholasticism/Suarez/IntegratedCauses.lean	36
+Suarez.Integrated.AttributeLaws	undivided	law	∀ (x : α), w.existsHere x → ¬a.divided x		Scholasticism/Suarez/IntegratedAttributes.lean	34
+Suarez.Integrated.AttributeLaws	continuum	law	∃ x, w.existsHere x ∧ a.divisible x		Scholasticism/Suarez/IntegratedAttributes.lean	34
+Suarez.Integrated.AttributeLaws	knowable	law	∀ (x : α), w.existsHere x → ∃ i, a.representableTo x i		Scholasticism/Suarez/IntegratedAttributes.lean	34
+Suarez.Integrated.AttributeLaws	perfection	law	∀ (x : α), w.existsHere x → ∃ p, a.fittingPerfection x p		Scholasticism/Suarez/IntegratedAttributes.lean	34
+Suarez.Integrated.AttributeLaws	bearer	law	∀ (x p : α), a.fittingPerfection x p → w.existsHere x		Scholasticism/Suarez/IntegratedAttributes.lean	34
+Suarez.Integrated.AttributeLaws	suitability	law	∀ (x : α), w.existsHere x → ∃ y, a.suitedTo x y		Scholasticism/Suarez/IntegratedAttributes.lean	34
+Suarez.Integrated.Attributes	divided	data	α → Prop		Scholasticism/Suarez/IntegratedAttributes.lean	11
+Suarez.Integrated.Attributes	divisible	data	α → Prop		Scholasticism/Suarez/IntegratedAttributes.lean	11
+Suarez.Integrated.Attributes	representableTo	data	α → α → Prop		Scholasticism/Suarez/IntegratedAttributes.lean	11
+Suarez.Integrated.Attributes	fittingPerfection	data	α → α → Prop		Scholasticism/Suarez/IntegratedAttributes.lean	11
+Suarez.Integrated.Attributes	suitedTo	data	α → α → Prop		Scholasticism/Suarez/IntegratedAttributes.lean	11
+Suarez.Integrated.BeingLaws	scope	law	Suarez.ScopeTests W.subject	Suarez.ScopeTests	Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	catalogue	law	∃ p, Suarez.Adequate W.inScope (W.subject.covers p)		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	actual_real	law	∀ (x : α), W.existsHere x → W.canExist x		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	producible_real	law	∀ (x : α), W.producible x → W.canExist x		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	intelligible_as_possible	law	∀ (x : α), W.producible x → W.conceivedAsPossible x		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	reason_only	law	∀ (x : α), W.isThoughtConstruct x → ¬W.canExist x		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	source_actual	law	W.existsHere W.god		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	source_unproducible	law	¬W.producible W.god		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	actual_creature_has_cause	law	∀ (x : α), W.existsHere x → x ≠ W.god → ∃ a, W.produces a x		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.BeingLaws	production	law	∀ (a x : α), W.produces a x → W.existsHere x ∧ W.producible x		Scholasticism/Suarez/IntegratedBeing.lean	12
+Suarez.Integrated.Communication	principle	data	α → α → Prop		Scholasticism/Suarez/IntegratedCauses.lean	13
+Suarez.Integrated.Communication	givesBeing	data	α → α → Prop		Scholasticism/Suarez/IntegratedCauses.lean	13
+Suarez.Integrated.Communication	characterizes	law	∀ (x y : α), w.properCause x y ↔ principle x y ∧ givesBeing x y		Scholasticism/Suarez/IntegratedCauses.lean	13
+Suarez.Integrated.Communication	reception	law	∀ (x y : α), w.dependsOn y x ↔ givesBeing x y		Scholasticism/Suarez/IntegratedCauses.lean	13
+Suarez.Integrated.Communication	origin	law	∀ (x y : α), givesBeing x y → principle x y		Scholasticism/Suarez/IntegratedCauses.lean	13
+Suarez.Integrated.Constitution	body	data	α → α → α → Prop		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	qualification	data	α → α → α → Prop		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	firstMatter	data	α → Prop		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	producedIn	data	α → α → Prop		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	presupposesSubject	data	α → α → Prop		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	bodyRoles	law	∀ {m f b : α}, body m f b → W.materiallySupports m b ∧ W.givesFormTo f b ∧ W.substance m ∧ W.substance f ∧ W.substance b ∧ W.existsHere m ∧ firstMatter m ∧ ¬firstMatter f		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	unformed	law	∀ {m : α}, firstMatter m → ¬∃ n f, body n f m		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	accidentalRoles	law	∀ {s a q : α}, qualification s a q → W.isBorneBy a s ∧ W.givesFormTo a q ∧ ¬W.substance a		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	naturalSupport	law	∀ {a s : α}, W.isBorneBy a s → W.materiallySupports s a		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Constitution	productionInSubject	law	∀ {a s : α}, producedIn a s → presupposesSubject a s ∧ W.isBorneBy a s		Scholasticism/Suarez/IntegratedConstitution.lean	16
+Suarez.Integrated.Exercises	proceedsFrom	data	Act → α → Prop		Scholasticism/Suarez/IntegratedSystem.lean	13
+Suarez.Integrated.Exercises	effect	data	Act → α		Scholasticism/Suarez/IntegratedSystem.lean	13
+Suarez.Integrated.Exercises	occurs	data	Act → Prop		Scholasticism/Suarez/IntegratedSystem.lean	13
+Suarez.Integrated.Exercises	realizes	law	∀ (c x : α), w.produces c x ↔ ∃ k, occurs k ∧ proceedsFrom k c ∧ effect k = x		Scholasticism/Suarez/IntegratedSystem.lean	13
+Suarez.Integrated.ImmediateSupply	first	law	Suarez.Integrated.Unproduced w w.god		Scholasticism/Suarez/IntegratedCircumstances.lean	21
+Suarez.Integrated.ImmediateSupply	actualProducer	law	∀ (c x : α), w.produces c x → w.existsHere c		Scholasticism/Suarez/IntegratedCircumstances.lean	21
+Suarez.Integrated.ImmediateSupply	supplies	law	∀ (x : α), w.existsHere x → x ≠ w.god → w.produces w.god x		Scholasticism/Suarez/IntegratedCircumstances.lean	21
+Suarez.Integrated.IntellectualOrder	now	data	τ		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	present	data	τ → α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	current	law	∀ (x : α), present now x ↔ W.existsHere x		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	withinPower	data	α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	knows	data	Suarez.Integrated.DivineConsideration → α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	powerScope	law	∀ (x : α), W.producible x → withinPower x		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	simpleIntelligence	law	∀ (x : α), withinPower x → knows Suarez.Integrated.DivineConsideration.possible x		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	visionRange	law	∀ (x : α), knows Suarez.Integrated.DivineConsideration.vision x ↔ ∃ t, present t x		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	intellectual	data	α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	ownSubsistence	data	α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	communicatedAsNature	data	α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.IntellectualOrder	termination	law	∀ (x : α), ownSubsistence x → ¬communicatedAsNature x		Scholasticism/Suarez/IntegratedIntellect.lean	17
+Suarez.Integrated.Reception	receives	data	α → α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	70
+Suarez.Integrated.Reception	represents	data	α → α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	70
+Suarez.Integrated.Reception	exactImage	data	α → α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	70
+Suarez.Integrated.Reception	sensible	data	α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	70
+Suarez.Integrated.Reception	presentsInherence	data	α → α → α → Prop		Scholasticism/Suarez/IntegratedIntellect.lean	70
+Suarez.Integrated.SubstantialOrder	suitableBearer	law	∀ (a s : α), apt a s → W.canExist a ∧ W.canExist s ∧ ¬W.substance a ∧ W.substance s		Scholasticism/Suarez/IntegratedSubstanceOrder.lean	13
+Suarez.Integrated.SubstantialOrder	requiresBearer	law	∀ (x : α), domain x → ¬W.substance x → ∃ s, apt x s		Scholasticism/Suarez/IntegratedSubstanceOrder.lean	13
+Suarez.Integrated.System	communication	record	Suarez.Integrated.Communication w	Suarez.Integrated.Communication	Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	actions	record	Suarez.Integrated.Exercises w Act	Suarez.Integrated.Exercises	Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	actualProducer	law	∀ (c x : α), w.produces c x → w.existsHere c		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	common	law	Suarez.Integrated.CommonAncestry w		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	attributes	law	Suarez.Integrated.AttributeLaws w a	Suarez.Integrated.AttributeLaws	Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	scope	law	Suarez.ScopeTests w.subject	Suarez.ScopeTests	Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	catalogue	law	∃ p, Suarez.Adequate w.inScope (w.subject.covers p)		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	actualReal	law	∀ (x : α), w.existsHere x → w.canExist x		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	aptitudeReal	law	∀ (x : α), w.producible x → w.canExist x		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	intelligibility	law	∀ (x : α), w.producible x → w.conceivedAsPossible x		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	firstActual	law	w.existsHere w.god		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	firstUnproducible	law	¬w.producible w.god		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	production	law	∀ (c x : α), w.produces c x → w.existsHere x ∧ w.producible x		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	presented	data	α → Prop		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	aptitude	data	α → α → Prop		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	intentional	law	∀ (x : α), w.isThoughtConstruct x ↔ presented x ∧ ¬w.canExist x		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	reception	law	∀ (f s : α), w.isBorneBy f s → w.existsHere f ∧ w.existsHere s ∧ ¬w.substance f ∧ aptitude f s		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.System	support	law	∀ (f s : α), w.isBorneBy f s → w.materiallySupports s f		Scholasticism/Suarez/IntegratedSystem.lean	39
+Suarez.Integrated.TotalityLaws	dependentCollection	data	(α → Prop) → Prop		Scholasticism/Suarez/IntegratedCauses.lean	96
+Suarez.Integrated.TotalityLaws	actualProducer	law	∀ (x e : α), w.produces x e → w.existsHere x		Scholasticism/Suarez/IntegratedCauses.lean	96
+Suarez.Integrated.TotalityLaws	fromMembers	law	∀ (S : α → Prop), (∃ x, S x) → (∀ (x : α), S x → w.existsHere x) → (∀ (x : α), S x → ∃ y, w.produces y x) → dependentCollection S		Scholasticism/Suarez/IntegratedCauses.lean	96
+Suarez.Integrated.TotalityLaws	externalSource	law	∀ (S : α → Prop), dependentCollection S → ∃ c x, ¬S c ∧ S x ∧ w.produces c x		Scholasticism/Suarez/IntegratedCauses.lean	96
+Suarez.Integrated.WorldBasis	scope	law	Suarez.Adequate w.inScope w.canExist		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	sourceSubstance	law	w.substance w.god		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	sourceOutsideCategories	law	¬w.categorized w.god		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	feature	law	∃ x, w.inScope x ∧ ¬w.substance x		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	aggregate	law	∃ x, w.aggregate x ∧ ¬w.inScope x		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	actualReal	law	∀ (x : α), w.existsHere x → w.canExist x		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	producibleReal	law	∀ (x : α), w.producible x → w.canExist x		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	intelligibility	law	∀ (x : α), w.producible x → w.conceivedAsPossible x		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	intentional	law	∀ (x : α), w.isThoughtConstruct x → ¬w.canExist x		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	sourceActual	law	w.existsHere w.god		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	sourceUnproducible	law	¬w.producible w.god		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	ancestry	law	Suarez.Integrated.CommonAncestry w		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	endpoints	law	∀ (c x : α), w.produces c x → w.existsHere c ∧ w.existsHere x ∧ w.producible x		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	contribution	law	∀ (c x : α), w.properCause c x ↔ w.dependsOn x c		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.Integrated.WorldBasis	inherence	law	∀ (f b : α), w.isBorneBy f b → w.existsHere f ∧ w.existsHere b ∧ ¬w.substance f ∧ w.materiallySupports b f		Scholasticism/Suarez/WorldExtension.lean	9
+Suarez.ScopeEvidence	god_direct	law	s.inScope s.god		Scholasticism/Suarez/DM_I_1.lean	56
+Suarez.ScopeEvidence	god_substance	law	s.substance s.god		Scholasticism/Suarez/DM_I_1.lean	56
+Suarez.ScopeEvidence	god_outside_categories	law	¬s.inCategory s.god		Scholasticism/Suarez/DM_I_1.lean	56
+Suarez.ScopeEvidence	real_accident	law	∃ x, s.inScope x ∧ ¬s.substance x		Scholasticism/Suarez/DM_I_1.lean	56
+Suarez.ScopeEvidence	being_of_reason	law	∃ x, s.isThoughtConstruct x ∧ ¬s.inScope x		Scholasticism/Suarez/DM_I_1.lean	56
+Suarez.ScopeEvidence	mere_aggregate	law	∃ x, s.mereAggregate x ∧ ¬s.inScope x		Scholasticism/Suarez/DM_I_1.lean	56
+Suarez.ScopeTests	god_direct	law	s.inScope s.god		Scholasticism/Suarez/DM_I_1.lean	47
+Suarez.ScopeTests	god_substance	law	s.substance s.god		Scholasticism/Suarez/DM_I_1.lean	47
+Suarez.ScopeTests	god_outside_categories	law	¬s.inCategory s.god		Scholasticism/Suarez/DM_I_1.lean	47
+Suarez.ScopeTests	real_accident	law	∃ x, s.inScope x ∧ ¬s.substance x		Scholasticism/Suarez/DM_I_1.lean	47
+Suarez.ScopeTests	mere_aggregate	law	∃ x, s.mereAggregate x ∧ ¬s.inScope x		Scholasticism/Suarez/DM_I_1.lean	47
+Suarez.SensesOfBeing	hasRealEssence	data	Topic → Prop		Scholasticism/Suarez/DM_II_4.lean	9
+Suarez.SensesOfBeing	actuallyExists	data	Topic → Prop		Scholasticism/Suarez/DM_II_4.lean	9
+Suarez.SensesOfBeing	actual_has_essence	law	∀ (x : Topic), actuallyExists x → hasRealEssence x		Scholasticism/Suarez/DM_II_4.lean	9
+Suarez.SubjectMatter	direct	data	Topic → Prop		Scholasticism/Suarez/DM_I_1.lean	17
+Suarez.SubjectMatter	realBeing	data	Topic → Prop		Scholasticism/Suarez/DM_I_1.lean	17
+Suarez.SubjectMatter	beingOfReason	data	Topic → Prop		Scholasticism/Suarez/DM_I_1.lean	17
+Suarez.SubjectMatter	mereAggregate	data	Topic → Prop		Scholasticism/Suarez/DM_I_1.lean	17
+Suarez.SubjectMatter	substance	data	Topic → Prop		Scholasticism/Suarez/DM_I_1.lean	17
+Suarez.SubjectMatter	immaterial	data	Topic → Prop		Scholasticism/Suarez/DM_I_1.lean	17
+Suarez.SubjectMatter	inCategory	data	Topic → Prop		Scholasticism/Suarez/DM_I_1.lean	17
+Suarez.SubjectMatter	god	data	Topic		Scholasticism/Suarez/DM_I_1.lean	17
+Suarez.World	actual	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	real	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	substance	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	immaterial	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	categorized	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	ofReason	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	aggregate	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	direct	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	producible	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	intelligible	data	α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	god	data	α		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	material	data	α → α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	formal	data	α → α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	efficient	data	α → α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	finalCause	data	α → α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	inheres	data	α → α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+Suarez.World	dependsOn	data	α → α → Prop		Scholasticism/Suarez/IntegratedWorld.lean	8
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	actual	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	real	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	direct	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	substance	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	categorized	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	aggregate	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	producible	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	intelligible	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	ofReason	data	List (Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	formal	data	List (Fin 3 × Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	material	data	List (Fin 3 × Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	efficient	data	List (Fin 3 × Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	inheres	data	List (Fin 3 × Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78
+_private.Scholasticism.Suarez.WorldBasisModels.0.Suarez.Integrated.Tables	dependsOn	data	List (Fin 3 × Fin 3)		Scholasticism/Suarez/WorldBasisModels.lean	78

@@ -1,0 +1,182 @@
+unit	scope	lean_module	isabelle_theory	theorems	reading
+L.I.2	Genesis and baptismal interpretations of common nature	Scholasticism.Lombard.DivineUnity	Lombard_Divine_Unity	genesis_plural_and_one_image;baptismal_name_identifies_one_nature	sent:I:2
+L.I.3	Maker of a mutable work, mental powers, uniqueness of a sufficient principle	Scholasticism.Lombard.DivineUnity	Lombard_Divine_Unity	mutable_work_points_beyond_human_art;powers_of_mind_have_equal_scope;first_principles_cannot_be_two	sent:I:3
+L.I.4	Self-generation dilemma and the collective converse	Scholasticism.Lombard.DivineUnity	Lombard_Divine_Unity	begotten_is_another_person_of_the_same_nature;one_god_collectively_names_the_three	sent:I:4
+L.I.5	Essential predication, natural source, material division	Scholasticism.Lombard.Generation	Lombard_Generation	generation_cannot_be_predicated_of_common_essence;natural_sonship_preserves_the_source	sent:I:5
+L.I.6	Willing, anterior decree, and the objects of knowledge	Scholasticism.Lombard.Generation	Lombard_Generation	willing_is_present_without_deliberative_priority;knowledge_and_will_have_distinct_object_ranges	sent:I:6
+L.I.7	Exhaustion of possible offspring and identity of essential power	Scholasticism.Lombard.Generation	Lombard_Generation	son_has_no_possible_offspring_in_the_trinity;same_power_with_distinct_personal_roles	sent:I:7
+L.I.8	Separable accidents and the reality of essential perfections	Scholasticism.Lombard.Generation	Lombard_Generation	immutable_being_has_no_separable_accident;essential_names_agree_despite_plurality	sent:I:8
+L.I.9	Coeternal offspring and completion of eternal generation	Scholasticism.Lombard.Generation	Lombard_Generation	eternal_father_requires_a_coeternal_son;eternal_generation_excludes_an_unfinished_birth	sent:I:9
+L.I.10	Essential charity and the Spirit as personal communion	Scholasticism.Lombard.Generation	Lombard_Generation	charity_is_common_and_also_a_personal_name	sent:I:10
+L.I.11	The Spirit of Father and Son	Scholasticism.Lombard.Procession	Lombard_Procession	spirit_of_two_distinct_persons	sent:I:11
+L.I.12	Principality without earlier or fuller procession	Scholasticism.Lombard.Procession	Lombard_Procession	no_interval_between_spirations;one_entire_terminus_of_procession	sent:I:12
+L.I.13	Generation, procession, and the senses of unbegotten	Scholasticism.Lombard.Procession	Lombard_Procession	unbegotten_has_two_readings	sent:I:13
+L.I.14	The gift and its human minister	Scholasticism.Lombard.Procession	Lombard_Procession	minister_petitions_for_the_personal_gift	sent:I:14
+L.I.15	The common act of sending and the person sent	Scholasticism.Lombard.Procession	Lombard_Procession	son_cooperates_in_his_own_mission;repeated_mission_and_unique_incarnation	sent:I:15
+L.I.16	Visible mission and personal union	Scholasticism.Lombard.Procession	Lombard_Procession	visible_spirit_sign_need_not_be_assumed;comparison_in_two_natures	sent:I:16
+L.I.17	The Spirit as the charity by which a person loves	Scholasticism.Lombard.Procession	Lombard_Procession	same_charity_unequally_received	sent:I:17
+L.I.18	An eternal gift and its temporal recipients	Scholasticism.Lombard.Procession	Lombard_Procession	gift_can_precede_any_recipient;beneficiary_is_not_the_begetter	sent:I:18
+L.I.19	Equal greatness and the integrity of each person	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	divine_greatness_does_not_add_across_persons;no_person_possesses_only_a_part	sent:I:19
+L.I.20	Power received whole in generation	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	the_son_lacks_no_essential_power;unequal_generation_would_imply_weakness_or_envy	sent:I:20
+L.I.21	What the exclusive term qualifies	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	alone_restricts_paternity_differently_from_divinity	sent:I:21
+L.I.22	Rules for essential and relative names	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	personal_name_does_not_transfer_with_essence;lordship_begins_with_a_subject	sent:I:22
+L.I.23	Counting persons and counting essences	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	distinct_hypostases_do_not_count_distinct_essences	sent:I:23
+L.I.24	The exclusion expressed by one, two, and three	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	three_names_exclude_solitude_and_a_fourth	sent:I:24
+L.I.25	Three readings of the word person	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	distinguishing_properties_cannot_be_read_off_essence	sent:I:25
+L.I.26	Proper relations and the vocabulary of reciprocity	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	adopted_child_is_not_the_only_begotten;giver_is_the_converse_of_gift_not_of_sonship	sent:I:26
+L.I.27	A personal name signifies a bearer and a relation	Scholasticism.Lombard.PersonalNames	Lombard_Personal_Names	god_from_god_has_directed_personal_reference	sent:I:27
+L.I.28	Innascibility, negation, and the image	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	nonbirth_is_weaker_than_absence_of_origin	sent:I:28
+L.I.29	The terminus of a principle	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	common_spiration_excludes_two_private_notions	sent:I:29
+L.I.30	Temporal denomination and the change of the recipient	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	self_gift_changes_the_relation_to_a_recipient	sent:I:30
+L.I.31	Equality as a relation grounded in essence	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	reciprocal_equality_has_one_essential_ground	sent:I:31
+L.I.32	The wisdom begotten and the love proceeding	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	begotten_wisdom_does_not_constitute_the_father	sent:I:32
+L.I.33	Intrinsic property and personal determination	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	intrinsic_relation_determines_its_personal_bearer	sent:I:33
+L.I.34	Consubstantiality and appropriation	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	appropriation_leaves_common_perfections_entire	sent:I:34
+L.I.35	One knowledge under different object descriptions	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	knowledge_can_remain_without_a_future_object	sent:I:35
+L.I.36	Being known, being made, and being from the substance	Scholasticism.Lombard.RelationsAndKnowledge	Lombard_Relations_And_Knowledge	known_evil_is_not_a_prepared_product;from_god_is_wider_than_of_his_substance	sent:I:36
+L.I.37	Presence, indwelling, and circumscription	Scholasticism.Lombard.Providence	Lombard_Providence	presence_exceeds_gracious_indwelling;universal_presence_excludes_local_limitation	sent:I:37
+L.I.38	Infallible foreknowledge and contingent events	Scholasticism.Lombard.Providence	Lombard_Providence	foreknowledge_is_infallible_in_each_circumstance	sent:I:38
+L.I.39	Different possible objects without temporal learning	Scholasticism.Lombard.Providence	Lombard_Providence	counterfactual_knowledge_is_not_acquisition_in_time	sent:I:39
+L.I.40	Election, foreseen fault, and prepared punishment	Scholasticism.Lombard.Providence	Lombard_Providence	election_excludes_joint_loss;foreseen_fault_and_prepared_punishment_are_distinct	sent:I:40
+L.I.41	The gift of faith and the changing tense of the known	Scholasticism.Lombard.Providence	Lombard_Providence	received_faith_cannot_be_anterior_merit_of_election;past_event_remains_known_without_future_tense	sent:I:41
+L.I.42	Active power and susceptibility to defect	Scholasticism.Lombard.Providence	Lombard_Providence	incorruptibility_is_compatible_with_active_omnipotence	sent:I:42
+L.I.43	Possible works beyond the actual order	Scholasticism.Lombard.Providence	Lombard_Providence	possible_restoration_of_judas_exceeds_actual_works	sent:I:43
+L.I.44	A better effect and the persistence of power	Scholasticism.Lombard.Providence	Lombard_Providence	better_effect_does_not_require_a_better_manner;one_power_under_changed_tenses	sent:I:44
+L.I.45	The divine will and the signs of willing	Scholasticism.Lombard.Providence	Lombard_Providence	command_to_abraham_is_not_a_decree_of_completion	sent:I:45
+L.I.46	Permitting evil and willing good from it	Scholasticism.Lombard.Providence	Lombard_Providence	permission_excludes_authorship_and_effective_prevention	sent:I:46
+L.I.47	Disobedience and the fulfillment of justice	Scholasticism.Lombard.Providence	Lombard_Providence	reward_or_judgment_fulfils_the_order	sent:I:47
+L.I.48	Agreement in outcome and agreement in intention	Scholasticism.Lombard.Providence	Lombard_Providence	agreement_on_outcome_does_not_measure_good_will	sent:I:48
+L.II.2	The creation of time and of angelic nature	Scholasticism.Lombard.AngelicCreation	Lombard_Angelic_Creation	angel_and_matter_have_no_precreation_interval;lucifers_aspiration_is_not_return_to_his_place	sent:II:2
+L.II.3	Natural gifts and original innocence	Scholasticism.Lombard.AngelicCreation	Lombard_Angelic_Creation	angelic_innocence_precedes_exercised_virtue	sent:II:3
+L.II.4	Foreknowledge of a fall and perfect beatitude	Scholasticism.Lombard.AngelicCreation	Lombard_Angelic_Creation	innocence_excludes_the_fallen_angels_foreseeing_their_fall	sent:II:4
+L.II.5	Perseverance, meritorious progress, and grace	Scholasticism.Lombard.AngelicCreation	Lombard_Angelic_Creation	standing_and_meritorious_advance_have_different_conditions	sent:II:5
+L.II.6	Rank, fall, and limits on the tempter	Scholasticism.Lombard.AngelicCreation	Lombard_Angelic_Creation	grade_does_not_decide_angelic_perseverance;defeated_tempter_lacks_a_further_attempt_conditionally	sent:II:6
+L.II.7	Confirmation and the limits of creaturely power	Scholasticism.Lombard.AngelicCreation	Lombard_Angelic_Creation	confirmed_liberty_outlasts_the_possibility_of_sin;seed_mediation_is_not_creation_from_nothing	sent:II:7
+L.II.8	What appears in an angelic theophany	Scholasticism.Lombard.AngelicCreation	Lombard_Angelic_Creation	visible_form_is_distinct_from_divine_essence	sent:II:8
+L.II.9	The constitution and restoration of angelic orders	Scholasticism.Lombard.AngelicCreation	Lombard_Angelic_Creation	natural_fitness_precedes_the_gracious_order	sent:II:9
+L.II.10	Angelic mission and the name of a messenger	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	isaiahs_seraph_tests_the_rule_for_external_mission	sent:II:10
+L.II.11	Guardianship and the number of those guarded	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	number_of_people_exceeds_individual_guardian_slots	sent:II:11
+L.II.12	Matter, formation, and the two senses of darkness	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	absence_of_light_allows_a_created_dark_medium	sent:II:12
+L.II.13	The first light and the divine Word	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	the_creative_word_is_not_a_successive_sound	sent:II:13
+L.II.14	What the creation narrative asserts and leaves open	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	second_day_refutes_goodness_only_if_expressly_named;the_first_days_precede_their_stellar_markers	sent:II:14
+L.II.15	Sabbath cessation and continuing governance	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	sabbath_rest_coexists_with_the_governance_of_creation	sent:II:15
+L.II.16	Image by nature and creature made to the image	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	created_image_does_not_entail_equality_with_exemplar	sent:II:16
+L.II.17	Creation of the soul and naming the tree	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	mutable_soul_cannot_be_a_share_of_immutable_deity;tree_named_by_transgression_can_be_naturally_good	sent:II:17
+L.II.18	Bodily origin and the causal account of a soul	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	prior_material_is_not_a_seminal_cause_of_every_form	sent:II:18
+L.II.19	Two senses of bodily immortality	Scholasticism.Lombard.CreationAndImage	Lombard_Creation_And_Image	original_and_resurrection_immortality_have_different_strength	sent:II:19
+L.II.20	Natural generation and the promised better state	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	innocent_birth_does_not_require_adult_stature	sent:II:20
+L.II.21	External suggestion and the scope of the command	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	transmitted_command_binds_the_second_recipient	sent:II:21
+L.II.22	Pride, ignorance, and responsibility	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	self_incurred_ignorance_does_not_excuse_as_such	sent:II:22
+L.II.23	Knowing the command without foreknowing one’s fall	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	knowledge_sufficient_for_obedience_is_not_prescience	sent:II:23
+L.II.24	From suggestion to consent	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	full_consent_can_precede_external_execution;two_offices_of_reason_can_differ_in_consent	sent:II:24
+L.II.25	Natural liberty and freedom through grace	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	freedom_from_coercion_persists_under_bondage	sent:II:25
+L.II.26	Prevenient and cooperating grace	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	prevenience_and_subsequence_do_not_form_a_circle;free_choice_fails_the_no_misuse_criterion	sent:II:26
+L.II.27	An infused virtue and its exercise	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	first_virtue_is_not_earned_by_its_own_first_exercise	sent:II:27
+L.II.28	Grace, choice, and the conditions of merit	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	meritorious_act_requires_consent_and_aid	sent:II:28
+L.II.29	Original virtue and its loss	Scholasticism.Lombard.FallAndGrace	Lombard_Fall_And_Grace	loss_at_the_fall_does_not_exclude_prior_virtue	sent:II:29
+L.II.30	Inherited disorder and the imitation of a deed	Scholasticism.Lombard.OriginalAndActualSin	Lombard_Original_And_Actual_Sin	infant_case_excludes_transmission_by_imitation_alone	sent:II:30
+L.II.31	Transmission through flesh and the subject of fault	Scholasticism.Lombard.OriginalAndActualSin	Lombard_Original_And_Actual_Sin	bodily_condition_is_not_itself_a_culpable_subject	sent:II:31
+L.II.32	Baptismal remission and remaining inclination	Scholasticism.Lombard.OriginalAndActualSin	Lombard_Original_And_Actual_Sin	postbaptismal_inclination_can_remain_without_liability	sent:II:32
+L.II.33	Adam’s act and the sins of later ancestors	Scholasticism.Lombard.OriginalAndActualSin	Lombard_Original_And_Actual_Sin	visited_parental_fault_requires_the_childs_own_imitation	sent:II:33
+L.II.34	Evil presupposes a good subject	Scholasticism.Lombard.OriginalAndActualSin	Lombard_Original_And_Actual_Sin	corruption_requires_a_good_of_the_subject	sent:II:34
+L.II.35	The being of an act and the privation of rectitude	Scholasticism.Lombard.OriginalAndActualSin	Lombard_Original_And_Actual_Sin	existing_act_can_lack_its_due_order	sent:II:35
+L.II.36	Sin as punishment of a prior sin	Scholasticism.Lombard.OriginalAndActualSin	Lombard_Original_And_Actual_Sin	first_sin_cannot_punish_an_earlier_sin	sent:II:36
+L.II.37	Authorship of a deed under distinct respects	Scholasticism.Lombard.OriginalAndActualSin	Lombard_Original_And_Actual_Sin	authorship_of_being_does_not_transfer_to_moral_defect	sent:II:37
+L.II.38	Proximate ends and the end of a good will	Scholasticism.Lombard.IntentionAndPower	Lombard_Intention_And_Power	distinct_proximate_ends_can_share_one_ultimate_end	sent:II:38
+L.II.39	A natural faculty and its elicited acts	Scholasticism.Lombard.IntentionAndPower	Lombard_Intention_And_Power	natural_will_can_exist_without_an_elicited_act	sent:II:39
+L.II.40	Why a proposed good end cannot justify every action	Scholasticism.Lombard.IntentionAndPower	Lombard_Intention_And_Power	a_proposed_good_end_does_not_permit_every_act	sent:II:40
+L.II.41	Useful relief and merit for eternal life	Scholasticism.Lombard.IntentionAndPower	Lombard_Intention_And_Power	benefiting_the_neighbor_can_differ_from_merit	sent:II:41
+L.II.42	A passing act, enduring liability, and roots of sin	Scholasticism.Lombard.IntentionAndPower	Lombard_Intention_And_Power	liability_can_outlast_the_commission_of_a_sin;root_of_a_kind_does_not_distribute_to_every_instance	sent:II:42
+L.II.43	Final impenitence and the scope of irreversibility	Scholasticism.Lombard.IntentionAndPower	Lombard_Intention_And_Power	repentance_excludes_final_impenitence	sent:II:43
+L.II.44	Power entrusted and the limits of obedience	Scholasticism.Lombard.IntentionAndPower	Lombard_Intention_And_Power	entrusted_authority_does_not_make_every_order_binding	sent:II:44
+L.II.1	One creator and the good of the rational creature	Scholasticism.Lombard.CreativeGoodness	Lombard_Creative_Goodness	genesis_excludes_a_second_uncreated_principle;worship_benefits_the_creature_without_perfecting_god;repair_of_angelic_loss_is_not_the_only_end	sent:II:1
+L.III.1	The fitting personal subject of the Incarnation	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	fittingness_of_preserving_one_filial_subject	sent:III:1
+L.III.2	Wholeness, mediation, and simultaneity of assumption	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	whole_human_healing_requires_flesh_and_soul;conception_leaves_no_unassumed_flesh_interval	sent:III:2
+L.III.3	Human descent and freedom from inherited fault	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	material_descent_does_not_make_christ_tithed_in_abraham	sent:III:3
+L.III.4	Conceived of the Spirit without filial descent from him	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	efficient_agency_in_conception_does_not_make_a_father	sent:III:4
+L.III.5	Taking a nature and assuming a person	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	assumption_excludes_an_antecedent_independent_person	sent:III:5
+L.III.6	Three interpretations of the Word made flesh	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	one_person_does_not_adjudicate_the_three_accounts	sent:III:6
+L.III.7	Predestination of the man and the name Lord	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	appointment_as_man_does_not_begin_divine_sonship	sent:III:7
+L.III.8	Two births of the same Son	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	two_nativities_have_one_personal_subject	sent:III:8
+L.III.9	Worship directed to the incarnate subject	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	worship_of_the_incarnate_word_has_a_divine_recipient	sent:III:9
+L.III.10	The natural Son and the predestined union	Scholasticism.Lombard.Incarnation	Lombard_Incarnation	grace_of_union_does_not_make_the_son_adoptive	sent:III:10
+L.III.11	Created humanity and the name of the eternal subject	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	commissioned_audience_does_not_include_its_divine_sender	sent:III:11
+L.III.12	Alternative assumptions and the actual union	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	impeccability_is_considered_with_the_union_retained	sent:III:12
+L.III.13	Growth in manifestation and fullness of grace	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	later_manifestation_need_not_be_new_acquisition	sent:III:13
+L.III.14	The scope of knowledge and the power of creation	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	knowledge_of_creation_does_not_transfer_its_power	sent:III:14
+L.III.15	True sorrow without domination of reason	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	true_sorrow_need_not_overwhelm_reason	sent:III:15
+L.III.16	Voluntarily assuming a necessity to suffer	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	necessary_death_within_an_assumption_does_not_necessitate_assuming	sent:III:16
+L.III.17	Two wills and the prayer about the cup	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	natural_aversion_and_settled_assent_have_distinct_ends	sent:III:17
+L.III.18	Merit for glorification and the prior fullness of grace	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	increased_immunity_does_not_imply_increased_holiness	sent:III:18
+L.III.19	The effects of redemption and the office of the mediator	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	received_love_of_the_passion_leads_to_release;common_power_and_singular_mediation	sent:III:19
+L.III.20	Justice, fittingness, and the agents of the Passion	Scholasticism.Lombard.PassionAndRedemption	Lombard_Passion_And_Redemption	seizure_of_the_innocent_has_no_title_by_debt	sent:III:20
+L.III.21	Death and the abiding union with the Word	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	separation_at_death_does_not_break_personal_union	sent:III:21
+L.III.22	The whole person and the whole of a nature	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	whole_person_present_without_every_human_constituent	sent:III:22
+L.III.23	Assent, living faith, and its object	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	unformed_assent_can_lack_faith_working_by_love;one_object_of_faith_can_have_distinct_believers	sent:III:23
+L.III.24	What Peter sees and what he believes at the Passion	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	peter_sees_death_and_believes_the_identity_of_the_dying	sent:III:24
+L.III.25	Explicit and veiled faith before the Incarnation	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	veiled_faith_need_not_articulate_every_article	sent:III:25
+L.III.26	Faith, hope, and an already possessed good	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	past_passion_is_believed_without_being_hoped_as_future	sent:III:26
+L.III.27	One charity and the two commandments	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	neighbor_loved_for_god_presupposes_love_of_god	sent:III:27
+L.III.28	The extension of the command to love one’s neighbor	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	angelic_mercy_satisfies_the_neighbor_relation	sent:III:28
+L.III.29	Universal love and priority in rendering aid	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	universal_charity_need_not_mean_universal_distribution	sent:III:29
+L.III.30	Comparing the love of friends and enemies	Scholasticism.Lombard.FaithAndCharity	Lombard_Faith_And_Charity	loving_friends_and_enemies_strictly_extends_the_scope	sent:III:30
+L.III.31	Charity’s permanence and the loss of charity	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	loss_of_charity_in_a_person_does_not_contradict_its_abiding_kind	sent:III:31
+L.III.32	One divine love and unequal gifts	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	unequal_gifts_do_not_require_distinct_intrinsic_loves	sent:III:32
+L.III.33	Virtues and their works after present dangers cease	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	virtue_can_abide_when_the_present_exercise_has_no_occasion	sent:III:33
+L.III.34	Servile fear, initial fear, and enduring reverence	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	abiding_reverence_does_not_require_a_threat_of_separation	sent:III:34
+L.III.35	The objects of wisdom, understanding, and knowledge	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	understanding_extends_to_a_created_spirit	sent:III:35
+L.III.36	Connection of virtues and excellence in their works	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	equal_habits_can_be_distinguished_in_their_outward_exercise	sent:III:36
+L.III.37	The twofold ordering of the Decalogue	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	two_tables_refer_each_command_to_one_of_the_loves	sent:III:37
+L.III.38	A false assertion, deception, and the speaker’s belief	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	truth_value_alone_does_not_classify_a_speakers_veracity	sent:III:38
+L.III.39	The discipline of oaths and an unlawful promise	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	an_oath_does_not_obligate_its_forbidden_performance	sent:III:39
+L.III.40	The letter, the interior act, and grace	Scholasticism.Lombard.VirtuesAndLaw	Lombard_Virtues_And_Law	prohibition_of_coveting_reaches_the_interior	sent:III:40
+L.IV.1	Institution, promise, and the remedies of different ages	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	a_remedy_before_circumcision_exceeds_the_later_rite	sent:IV:1
+L.IV.2	The baptisms of John and of Christ	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	johns_baptism_signifies_beyond_what_it_confers	sent:IV:2
+L.IV.3	Baptismal form and the number of immersions	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	valid_single_immersion_and_local_custom	sent:IV:3
+L.IV.4	Receiving the baptismal sign and receiving its fruit	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	baptismal_sign_and_fruit_have_different_extensions	sent:IV:4
+L.IV.5	Why the minister does not determine the goodness of baptism	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	distinct_ministers_can_administer_one_principals_baptism	sent:IV:5
+L.IV.6	Form, intention, and an apparent washing	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	a_simulated_washing_can_satisfy_outward_features	sent:IV:6
+L.IV.7	Confirmation and a distinct gift after baptism	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	confirmation_strengthening_is_not_another_regeneration	sent:IV:7
+L.IV.8	Two things signified in the Eucharist	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	eucharistic_signification_exceeds_sacramental_containment	sent:IV:8
+L.IV.9	Sacramental eating and spiritual eating	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	unworthy_communicant_distinguishes_two_modes_of_eating	sent:IV:9
+L.IV.10	True presence under each species	Scholasticism.Lombard.BaptismAndTable	Lombard_Baptism_And_Table	two_species_refer_to_the_same_present_christ	sent:IV:10
+L.IV.11	What a change of appearance would explain	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	persistence_excludes_change_of_sensible_form	sent:IV:11
+L.IV.12	Breaking the sign and commemorating the sacrifice	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	whole_presence_is_shared_by_distinct_portions;distinct_memorials_can_commemorate_one_oblation	sent:IV:12
+L.IV.13	Ministerial conduct, communion, and the definition of heresy	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	following_a_new_false_opinion_for_advantage_satisfies_the_quoted_definition_without_inventing_it	sent:IV:13
+L.IV.14	Repeated pardon and the history of David	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	davids_two_pardons_refute_a_once_only_rule	sent:IV:14
+L.IV.15	The retained wrong and genuine restitution	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	retention_when_restitution_is_possible_defeats_penance	sent:IV:15
+L.IV.16	Satisfaction, renewed hatred, and daily faults	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	outward_performance_with_hatred_fails_satisfaction	sent:IV:16
+L.IV.17	Confession under impossibility	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	lepers_cleansed_before_inspection_limit_temporal_necessity	sent:IV:17
+L.IV.18	The keys and the limits of human judgment	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	mistaken_human_binding_does_not_determine_divine_judgment	sent:IV:18
+L.IV.19	The office of blessing and the minister’s deserts	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	caiaphas_refutes_inference_from_gift_to_merit	sent:IV:19
+L.IV.20	Death before completing satisfaction	Scholasticism.Lombard.ConversionAndPenance	Lombard_Conversion_And_Penance	sufficient_contrition_excludes_further_purgation_for_that_debt	sent:IV:20
+L.IV.21	Liability after death and the scope of confession	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	loss_of_works_alone_does_not_establish_the_pauline_case	sent:IV:21
+L.IV.22	Does forgiven guilt return?	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	greater_penalty_underdetermines_return_of_old_guilt	sent:IV:22
+L.IV.23	Anointing and the qualified promise of bodily relief	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	anointing_spiritual_relief_need_not_include_bodily_recovery	sent:IV:23
+L.IV.24	Orders, degrees, and the name of an office	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	cantor_is_an_office_outside_the_seven_named_orders	sent:IV:24
+L.IV.25	The sale of benefits inseparable from an office	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	an_inseparable_benefit_cannot_be_conveyed_alone	sent:IV:25
+L.IV.26	The two unions signified by marriage	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	two_nuptial_aspects_signify_distinct_unions	sent:IV:26
+L.IV.27	Present consent and prospective betrothal	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	shared_betrothal_name_does_not_decide_present_marriage	sent:IV:27
+L.IV.28	The object of matrimonial consent	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	continent_marriage_excludes_a_universal_intent_to_intercourse	sent:IV:28
+L.IV.29	Coercion and subsequent free consent	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	subsequent_consent_does_not_ratify_the_initial_force_as_consent	sent:IV:29
+L.IV.30	Mistaken identity and mistaken attributes	Scholasticism.Lombard.OrdersAndMarriage	Lombard_Orders_And_Marriage	consent_to_one_person_does_not_reach_a_substitute	sent:IV:30
+L.IV.31	Separation of spouses and persistence of the bond	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	bodily_separation_need_not_terminate_the_bond	sent:IV:31
+L.IV.32	Mutual consent to continence	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	one_spouses_wish_does_not_establish_mutual_consent	sent:IV:32
+L.IV.33	A patriarchal precedent and its circumstances	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	the_patriarchal_justification_depends_on_its_historical_ground	sent:IV:33
+L.IV.34	Capacity at formation and illness acquired later	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	later_incapacity_can_coexist_with_an_existing_bond	sent:IV:34
+L.IV.35	The same standard for an accusation by either spouse	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	mutual_guilt_defeats_each_spouses_accusation_on_this_ground	sent:IV:35
+L.IV.36	Social condition at the exchange of consent	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	a_later_status_change_cannot_supply_an_original_error	sent:IV:36
+L.IV.37	Which grades carry a matrimonial impediment	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	clerical_status_exceeds_the_major_order_impediment	sent:IV:37
+L.IV.38	Violation of a vow and validity of a marriage	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	private_vow_breach_distinguishes_fault_from_dissolution	sent:IV:38
+L.IV.39	Conversion within an existing marriage	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	willing_cohabitation_excludes_desertion_as_this_ground	sent:IV:39
+L.IV.40	Two numberings of the same line of descent	Scholasticism.Lombard.MaritalBondAndKinship	Lombard_Marital_Bond_And_Kinship	including_the_trunk_reindexes_the_sixth_degree_as_seventh	sent:IV:40
+L.IV.41	Good faith in the discovery of prohibited kinship	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	putative_marriage_separates_childrens_status_from_the_bond	sent:IV:41
+L.IV.42	Spiritual kinship and successive marriages	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	renewed_widowhood_defeats_a_two_marriage_ceiling	sent:IV:42
+L.IV.43	Resurrection and those found alive	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	immortality_of_survivors_does_not_decide_intervening_death	sent:IV:43
+L.IV.44	Restored matter and its place in the risen body	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	restoration_to_one_body_need_not_restore_each_part_location	sent:IV:44
+L.IV.45	More prayers and the measure of their effect	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	speed_of_release_can_differ_while_fullness_is_equal	sent:IV:45
+L.IV.46	Justice and mercy in judging particular effects	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	hidden_equity_distinguishes_manifestation_from_divine_simplicity	sent:IV:46
+L.IV.47	Four classes in the judgment	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	absence_of_examination_does_not_decide_final_destiny	sent:IV:47
+L.IV.48	The visible judge and the vision of the Godhead	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	the_judges_visible_humanity_need_not_confer_beatific_sight	sent:IV:48
+L.IV.49	Equal objects of joy and differing intensity	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	equal_objects_of_joy_need_not_equal_its_degree	sent:IV:49
+L.IV.50	An evil will after the time of merit	Scholasticism.Lombard.JudgmentAndResurrection	Lombard_Judgment_And_Resurrection	continued_evil_will_after_death_does_not_accrue_new_demerit	sent:IV:50

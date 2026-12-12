@@ -1,0 +1,4 @@
+theory Aquinas_Supplement_Continued
+  imports Aquinas_AppendixJudgmentAndInheritedLoss
+begin
+end

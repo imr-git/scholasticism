@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foundations · Scholasticism</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202e34;background:#f8f7f2;font:15px/1.48 system-ui,-apple-system,sans-serif}
+header{background:#18313b;color:#fff;padding:23px 4vw 22px;display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.14}h1{font-size:32px}
+h2{font-size:28px;margin:8px 0 14px}h3,.label{font:650 11px/1.4 system-ui;letter-spacing:.09em;text-transform:uppercase;color:#576973}
+header .label{color:#b8d7d5;margin-bottom:5px}#totals{display:flex;flex-wrap:wrap;gap:24px;font-size:12px;color:#d9e6e4}#totals strong{display:block;font:25px Georgia;color:white}
+nav{background:#e8eee9;display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:11px 4vw;border-bottom:1px solid #cdd5d0}
+main{display:grid;grid-template-columns:minmax(260px,23%) 1fr;gap:2.6vw;margin:24px 4vw;max-width:1750px}
+button,select,input{color:inherit;font:inherit;border:1px solid #c9d3d1;background:#fff;border-radius:5px;padding:8px 10px;max-width:100%}
+button,select,summary{cursor:pointer}button:hover,a:hover{color:#006863;border-color:#007f77;background:#f1f9f7}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c58039}
+nav button{padding:5px 11px;font-size:13px}#search{width:100%;margin:7px 0}aside select{font-size:13px;margin:0 0 6px;width:100%}
+#found{font-size:13px;padding:6px 0;color:#5b656b}#list{max-height:69vh;overflow:auto;scrollbar-width:thin;border-top:1px solid #ced7d3}
+#list button{width:100%;text-align:left;padding:11px 6px;border:none;border-bottom:1px solid #dce1dd;border-radius:0;background:transparent;font-size:14px}
+#list button:hover,#list button.chosen{background:#e3eeea}#list button.chosen{box-shadow:inset 3px 0 #0f736c}
+small,.small{color:#536770;font-size:12px}small{display:block;margin:4px 0}button,article,aside,code{overflow-wrap:anywhere}article,aside{min-width:0}
+article{background:white;border:1px solid #d9ddd8;border-radius:7px;padding:22px 2vw}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}.bar select{font-size:13px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:13px;white-space:pre-wrap;line-height:1.65}
+.claim{background:#f3f6f4;border-left:3px solid #31786e;padding:10px 14px}
+.flow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4%;position:relative;align-items:center;margin:12px 0}
+.flow>div{position:relative;display:grid;gap:7px;min-width:0}.flow button,.here{font-size:13px;text-align:left;line-height:1.35;padding:9px}
+.here{background:#1a4e53;color:white;border-radius:5px}.here small{color:#bdded8}.flow h3{margin-bottom:3px}
+.flow svg{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}.empty{font:italic 15px Georgia;color:#63727a}
+section{border-top:1px solid #e3e7e4;margin-top:19px;padding-top:15px}summary{font-weight:550;color:#22575d;margin:9px 0}
+a{color:#16595a;text-decoration-thickness:1px;text-underline-offset:3px}li{margin:4px 0}
+.tag{font-weight:600;font-size:11px;color:#466069;background:#eef1f2;padding:3px 6px;border-radius:4px}.necessary{color:#0d6059;background:#ddf3e9}.removable{color:#8b4712;background:#faebd5}
+.input{display:grid;grid-template-columns:minmax(100px,23%) 1fr;align-items:baseline;gap:12px;border-top:1px solid #e6eae7;padding:7px 0}
+.input .input{display:block}.input .input small{display:inline;margin-left:6px}.input details{font-size:13px}.input summary{margin:4px 0}
+.witness{padding:10px;background:#f6f8f7;border-radius:4px}.witness p{margin:4px 0}.witness table{margin-top:7px}
+table{border-collapse:collapse;width:100%}td{vertical-align:top;padding:4px;border-bottom:1px solid #eee}
+#help{padding:0 4vw}#help p{max-width:1050px;margin-bottom:14px}
+#sources{background:#fff;padding:1px 4vw 2px;border-bottom:1px solid #d6dfdc}
+.trial{display:grid;grid-template-columns:minmax(245px,1fr) 2fr;gap:20px;padding:4px 0 18px}
+.trial label{display:block;margin:6px 0;cursor:pointer}.trial input{accent-color:#125558}
+.trial a{margin-right:10px}.trial p{margin:5px 0}.trial h3{margin-bottom:6px}
+#consequence{padding:14px 17px;background:#f2f6f4;border-left:3px solid #31786e}
+#consequence p{max-width:900px}#consequence .case{margin-top:8px;padding-top:6px;border-top:1px solid #dce2dc}
+@media(max-width:850px){.trial{grid-template-columns:1fr;gap:10px}}
+@media(max-width:850px){main{display:block}#list{max-height:165px}aside{margin-bottom:18px}.flow{grid-template-columns:1fr;gap:12px}.flow svg{display:none}.flow button,.here{font-size:14px}article{padding:16px}#totals{gap:12px}#totals strong{font-size:19px}h2{font-size:23px}}
+</style>
+<header><div><div class="label">Scholasticism &nbsp; / &nbsp; Lean and Isabelle</div><h1>Foundations and deductions</h1></div><div id="totals"></div></header>
+<nav id="topics"><span class="label">Explore</span><a href="README.md">Read the audit</a></nav>
+<details id="sources"><summary>Test the four premises for a unique first source</summary>
+<div class="trial"><div><h3>Assumptions</h3>
+<label><input type="checkbox" checked> At least one thing is actual.</label>
+<label><input type="checkbox" checked> Every producer is actual.</label>
+<label><input type="checkbox" checked> Production is well founded.</label>
+<label><input type="checkbox" checked> Every two actual things share an ancestor.</label>
+<p class="small">An ancestor can be the thing itself. A first source is actual and has no producer. A source need not produce anything.</p>
+</div><div id="consequence" aria-live="polite"></div></div>
+</details>
+<details id="help"><summary>How to read this graph</summary>
+<p>Arrows run from an earlier result to the proof that uses it. Each line indicates a use in a particular proof. It does not imply that every proof requires that earlier result. The default shows direct references present in both systems. Other views include links through helper declarations. Matching names locate parallel results without certifying logical equivalence.</p>
+<p>A necessary input has a finite counterexample to deleting it while retaining the other inputs. Removable inputs for each theorem were omitted together in a Lean kernel check. Unresolved includes untested cases. Inputs include outer implication antecedents. A record may package additional laws. A theorem with no links can still have many assumptions. Use the source links in the repository to inspect the authors' readings. This page works offline in browsers supporting gzip decompression.</p></details>
+<main><aside><label class="label" for="search">Find a theorem or source</label>
+<input id="search" type="search" placeholder="e.g. grace, ST.I.2.3, DM.20.3">
+<select aria-label="Author" id="author"><option value="">All authors</option><option>Aquinas</option><option>Lombard</option><option value="Suarez">Suárez</option><option value="Theology">Comparison</option></select>
+<select aria-label="Evidence" id="filter"><option value="">All results</option><option value="reduced">Removable premises</option><option value="proved">All proof inputs individually necessary</option><option value="open">Unresolved premises</option><option value="start">No earlier proof in this view</option><option value="paired">Paired results</option></select>
+<div id="found" aria-live="polite"></div><div id="list"></div></aside>
+<article id="detail">Reading local proof records…</article></main>
+<script>
+'use strict';
+const $=s=>document.getElementById(s), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const format=n=>n.toLocaleString('en-US'), title=t=>esc(t.replaceAll('_',' ')), author=t=>({Suarez:'Suárez',Theology:'Comparison'}[t]||t);
+const clean=s=>s.toLowerCase().replace(/_/g,' ');
+let data,edges,records,byKey,searchTerms,prior,next,current,mode='shared',limit=60;
+const topics=[['The Second Way','second_way'],['One source','source_identification'],['The 22 conditions','world_basis_iff_elementary_laws'],['Grace and signs','sacred_signs_differ_in_efficacy'],['Eve and Adam','the_argument_from_eves_greater_penalty_to_greater_fault_requires_the_penalties_to_order_faults_in_the_respect_compared']];
+function index(){
+ prior=data.map(()=>[]);next=data.map(()=>[]);
+ for(const [a,b,l,i] of edges){
+  if(mode==='shared'&&!(l==='direct'&&i==='direct')||mode==='lean'&&!l||mode==='isa'&&!i)continue;
+  const stamp=(l&&i?'Both':l?'Lean':'Isabelle')+((mode==='lean'?l==='helper':mode==='isa'?i==='helper':l==='helper'||i==='helper')?' · via helper':'');
+  prior[b].push([a,stamp]);next[a].push([b,stamp]);
+ }
+}
+function caption(t){return esc(author(t[1]))+' '+esc(t[2]||'')}
+function testSources(){
+ const examples=[
+  ['No actual things','Two topics, neither actual, with no production. There is no actual first source.'],
+  ['A producer outside actuality','Only B is actual. The only edge is A → B. The unproduced A is outside the actual domain, and the actual B has a producer.'],
+  ['A cycle','Only B is actual. The only edge is B → B. The only actual thing produces itself.'],
+  ['Two separate sources','A and B are both actual. There are no edges. Each is unproduced, so there are two first sources.']
+ ];
+ const states=[...document.querySelectorAll('#sources input')].map(el=>el.checked);
+ const proofs=(lean,isa)=>'<p class="small">New proofs &nbsp; <a href="../../scripts/foundations/Consequences.lean#L'+lean+'">Lean</a> <a href="../../scripts/foundations/Consequences.thy#L'+isa+'">Isabelle</a></p>';
+ const missing=examples.filter((_,i)=>!states[i]);
+ let html;
+ if(!missing.length){
+  html='<strong>Exactly one actual unproduced source exists.</strong>'+
+  '<p>Start with an actual thing. <a href="#series_has_first">Well-foundedness</a> gives a first ancestor. Since producers are actual, this ancestor is actual too. Two unproduced things could share an ancestor only by being identical. The first source therefore <a href="#one_source_in_order">reaches every actual thing</a>.</p>'+
+  '<p>This leaves the identity of the source open. Clear any assumption to see why it matters.</p>'+proofs(42,41);
+ }else{
+  html='<strong>These premises allow a failure of existence or uniqueness.</strong>'+
+  '<p>Each example satisfies all three premises other than the one it tests.</p>'+
+  missing.map(([label,description])=>'<p class="case"><b>'+label+'</b> · '+description+'</p>').join('')+proofs(109,105);
+ }
+ $('consequence').innerHTML=html;
+}
+function choose(id){
+ if(id===undefined)return;
+ if(location.hash.slice(1)!==data[id][0]) location.hash=data[id][0];
+ else draw(id);
+}
+function lookup(){
+ const terms=clean($('search').value.trim()).split(/\s+/), a=$('author').value, f=$('filter').value;
+ let matches=[];
+ for(let i=0;i<data.length;i++){
+  const t=data[i];if(a&&t[1]!==a||!terms.every(s=>searchTerms[i].includes(s)))continue;
+  if(f==='start'&&prior[i].length||f==='paired'&&!(t[5]&&t[7]))continue;
+  if(f==='reduced'&&!t[4].some(q=>q[2]==='removable')||f==='open'&&!t[4].some(q=>q[2]==='unresolved'))continue;
+  if(f==='proved'&&(!t[4].some(q=>q[2]==='necessary')||t[4].some(q=>['unresolved','removable'].includes(q[2]))))continue;
+  matches.push(i);
+ }
+ $('found').textContent=format(matches.length)+' results';
+ $('list').innerHTML=matches.slice(0,limit).map(i=>'<button data-id="'+i+'" class="'+(i===current?'chosen':'')+'">'+title(data[i][0])+'<small>'+caption(data[i])+'</small></button>').join('')+(matches.length>limit?'<button id="more">Show more results</button>':'');
+}
+function branches(items,label){
+ return '<div><h3>'+label+' · '+items.length+'</h3>'+(items.map(([i,stamp])=>'<button data-id="'+i+'">'+title(data[i][0])+'<small>'+caption(data[i])+' · '+stamp+'</small></button>').join('')||'<p class="empty">None in this view</p>')+'</div>';
+}
+function paths(){
+ const box=$('flow'); if(!box||window.innerWidth<=850)return;
+ const rect=box.getBoundingClientRect(),mid=$('mid').getBoundingClientRect();
+ const px=mid.left-rect.left, y=mid.top+mid.height/2-rect.top;
+ let s='<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#698e91"/></marker></defs>';
+ for(const el of box.querySelectorAll('button')){
+  const r=el.getBoundingClientRect(), z=r.top+r.height/2-rect.top;
+  const [x1,y1,x2,y2]=r.left<mid.left?[r.right-rect.left,z,px-2,y]:[mid.right-rect.left,y,r.left-rect.left-2,z],x=(x1+x2)/2;
+  s+='<path d="M'+x1+' '+y1+' C'+x+' '+y1+' '+x+' '+y2+' '+x2+' '+y2+'" stroke="#698e91" fill="none" marker-end="url(#tip)"/>';
+ }
+ $('lines').innerHTML=s;
+}
+function witness(model, args){
+ if(!model)return '';
+ const [size,tables]=model;
+ const intro='<details><summary>Why is this necessary?</summary><div class="witness"><p>Here the other proof inputs hold. This input and the conclusion are false.</p>';
+ if(!size)return intro+'<p>Suárez certificate · unlisted cells are zero. Each pair gives the cell index and value.</p><code>'+esc(JSON.stringify(tables,null,2))+'</code></div></details>';
+ const body=Object.entries(tables).map(([id,values])=>{
+  const [name,ty]=args[+id.slice(1)];
+  const prop=ty.endsWith('Prop');
+  const arity=values.length===1?0:Math.round(Math.log(values.length)/Math.log(size));
+  let value;
+  if(!arity)value=prop?(values[0]?'true':'false'):values[0];
+  else if(prop){
+   const tuples=values.flatMap((yes,n)=>yes?['('+Array.from({length:arity},(_,j)=>Math.floor(n/size**(arity-1-j))%size).join(', ')+')']:[]);
+   value=!tuples.length?'always false':tuples.length===values.length?'always true':'true on '+tuples.join(', ');
+  }else value='values ['+values.join(', ')+']';
+  return '<tr><td><code>'+esc(name)+'</code></td><td>'+value+'</td></tr>';
+ }).join('');
+ return intro+'<p>Object labels range from 0 to '+(size-1)+' in each type. A function table varies its last argument fastest.</p><table>'+body+'</table><p class="small">Only the stated premises constrain these symbols. Additional intended meanings could exclude this example.</p></div></details>';
+}
+function draw(i){
+ current=i;const t=data[i],args=t[4], params=args.filter(x=>x[2]==='parameter'), inputs=args.filter(x=>x[2]!=='parameter');
+ const source=(p,l,s)=>p?'<a href="../../'+esc(p)+'#L'+l+'">'+s+' · line '+l+'</a>':'';
+ const view='<select id="mode" aria-label="Proof graph">'+[['shared','Direct in both provers'],['lean','Lean with helpers'],['isa','Isabelle with helpers'],['all','All project uses']].map(([n,txt])=>'<option value="'+n+'" '+(n===mode?'selected':'')+'>'+txt+'</option>').join('')+'</select>';
+ function info(input){
+  const rec=records[input[3]];
+  const fields=rec?'<details><summary>Inspect '+rec[2].length+' fields</summary>'+
+    source(rec[0],rec[1],esc(input[3]))+rec[2].map(info).join('')+'</details>':'';
+  const test=input[2]==='necessary'?witness(t[12][args.indexOf(input)],args):'';
+  return '<div class="input"><div><span class="tag '+input[2]+'">'+input[2]+'</span><small>'+esc(input[0])+'</small></div><div><code>'+esc(input[1])+'</code>'+fields+test+'</div></div>';
+ }
+ $('detail').innerHTML='<div class="bar"><h3>'+caption(t)+'</h3>'+view+'</div><h2>'+title(t[0])+'</h2>'+
+ '<p class="small">'+[source(t[5],t[6],'Lean'),source(t[7],t[8],'Isabelle')].filter(Boolean).join(' &nbsp; · &nbsp; ')+'</p>'+
+ '<section><div class="flow" id="flow"><svg id="lines" aria-hidden="true"></svg>'+branches(prior[i],'Used here')+'<div class="here" id="mid"><small>Selected result</small>'+title(t[0])+'</div>'+branches(next[i],'Used later')+'</div></section>'+
+ (t[5]?'<section><h3>Lean conclusion after introducing binders</h3><div class="claim"><code>'+esc(t[3])+'</code></div>'+
+ '<details><summary>'+params.length+' parameters</summary>'+params.map(info).join('')+'</details>'+
+ '<h3>Inputs · '+inputs.length+'</h3><p class="small">Deletion tests apply to this theorem alone. Records can carry further premises.</p>'+inputs.map(info).join('')+
+ '<details><summary>Logical axioms in this Lean proof</summary><code>'+esc(t[10].join(', ')||'None recorded')+'</code></details></section>':'')+
+ (t[7]?'<details '+(!t[5]?'open':'')+'><summary>Isabelle statements and premises</summary>'+t[9].map(([goal,...hyps])=>'<div class="claim"><code>'+esc(goal)+'</code></div><ol>'+hyps.map(x=>'<li><code>'+esc(x)+'</code></li>').join('')+'</ol>').join('')+'</details>':'')+
+ (t[13]?'<details><summary>Shortened Isabelle statement · '+esc(t[13][0])+'</summary><div class="claim"><code>'+esc(t[13][1])+'</code></div></details>':'');
+ $('mode').onchange=e=>{mode=e.target.value;index();draw(i)};
+ lookup();paths();
+}
+window.addEventListener('resize',paths);
+async function boot(){
+ const bin=Uint8Array.from(atob('__GRAPH__'),ch=>ch.charCodeAt(0));
+ const unpack=new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'));
+ let stats;[data,edges,stats,records]=await new Response(unpack).json();
+ $('totals').innerHTML=stats.map((n,i)=>'<div><strong>'+format(n)+'</strong>'+['Shared direct links','Lean proof inputs','Necessary locally','Removable'][i]+'</div>').join('');
+ byKey=new Map(data.map((t,i)=>[t[0],i]));searchTerms=data.map(t=>clean(t[0]+' '+t[2]+' '+t[3]));
+ $('sources').onchange=testSources;testSources();
+ $('topics').insertAdjacentHTML('beforeend',topics.map(([s,k])=>'<button data-id="'+byKey.get(k)+'">'+s+'</button>').join(''));
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b){choose(+b.dataset.id);if(window.innerWidth<=850)$('detail').scrollIntoView()}if(e.target.id==='more'){limit+=80;lookup()}});
+ for(const name of ['search','author','filter'])$(name).oninput=()=>{limit=60;lookup();$('list').scrollTop=0};
+ function route(){
+  if(location.hash==='#sources')$('sources').open=true;
+  draw(byKey.get(location.hash.slice(1))??byKey.get('first_way'));
+ }
+ window.addEventListener('hashchange',route);index();route();
+}
+boot().catch(e=>{$('detail').textContent='Could not open the audit. '+e.message});
+</script></html>
