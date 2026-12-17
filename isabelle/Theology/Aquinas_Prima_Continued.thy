@@ -1,0 +1,4 @@
+theory Aquinas_Prima_Continued
+  imports Aquinas_DescentTheOriginOfFormAndTheMaterialSuppliedByNourishment
+begin
+end

@@ -1,0 +1,7 @@
+-- Root of the Scholasticism library.
+import Scholasticism.Suarez.CoreConsequencesEarly
+import Scholasticism.Suarez.CoreConsequencesMiddle
+import Scholasticism.Suarez.CoreConsequencesLate
+import Scholasticism.Suarez.CoreResiduals
+import Scholasticism.Suarez.ExerciseConcurrence
+import Scholasticism.Theology.SacramentalCausality

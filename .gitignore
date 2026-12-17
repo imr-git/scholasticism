@@ -1,0 +1,17 @@
+/.lake/
+/output/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.idea/
+.vscode/
+*.log
+*.aux
+*.synctex.gz
+*.olean
+*.ilean
+*.heap
+*.swp
+.env
+.env.*

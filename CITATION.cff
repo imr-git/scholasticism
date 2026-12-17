@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software by its author, title and version. When citing
+  an individual result, also give the historical locus, proof name and prover.
+type: software
+title: "Scholasticism: A Machine-Checked Reconstruction of Peter Lombard, Thomas Aquinas, and Francisco Suárez"
+authors:
+  - family-names: Rodriguez
+    given-names: Ivan M.
+version: "1.0.0-rc.1"
+date-released: "2026-12-12"
+repository-code: "https://github.com/imr-git/scholasticism"
+license: MIT
+abstract: >-
+  This first pass reconstructs arguments in Lean 4 and Isabelle/HOL across
+  all 182 distinctions of Peter Lombard’s Sentences, all 3,125 articles of
+  Thomas Aquinas’s Summa theologiae including the posthumous Supplement
+  and its appendices, and all 328 sections of Francisco Suárez’s
+  Disputationes metaphysicae. Detailed review of individual inferences continues.
+  Source registers and a dependency graph connect the arguments to their
+  proof statements. The software license applies to code and proofs.
+  Original prose and research data are separately licensed under CC BY 4.0.
+keywords:
+  - scholasticism
+  - mathematical theology
+  - formal philosophy
+  - metaphysics
+  - Lean 4
+  - Isabelle/HOL
+  - Thomas Aquinas
+  - Peter Lombard
+  - Francisco Suárez
+  - proof assistants

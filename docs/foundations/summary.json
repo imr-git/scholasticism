@@ -1,0 +1,125 @@
+{
+  "authors": {
+    "Aquinas": {
+      "additional_prior_witnesses": 0,
+      "countermodel": 76605,
+      "fully_classified": 25739,
+      "instance": 1,
+      "irredundant": 25494,
+      "isabelle": 29401,
+      "kernel deletion": 366,
+      "lean": 29401,
+      "no_project_prerequisite": 24331,
+      "no_proof_input": 1092,
+      "open": 201,
+      "outside fragment": 6096,
+      "paired": 29401,
+      "premise": 83268,
+      "record": 51,
+      "registered": 29389,
+      "strengthened": 273,
+      "tested": 25880,
+      "tested_inputs": 77170
+    },
+    "Lombard": {
+      "additional_prior_witnesses": 0,
+      "countermodel": 12398,
+      "fully_classified": 2882,
+      "irredundant": 2774,
+      "isabelle": 3270,
+      "kernel deletion": 132,
+      "lean": 3270,
+      "no_project_prerequisite": 2276,
+      "no_proof_input": 24,
+      "open": 79,
+      "outside fragment": 1144,
+      "paired": 3270,
+      "premise": 13753,
+      "registered": 3270,
+      "strengthened": 108,
+      "tested": 2944,
+      "tested_inputs": 12609
+    },
+    "Suarez": {
+      "additional_prior_witnesses": 4,
+      "countermodel": 2189,
+      "fully_classified": 556,
+      "irredundant": 553,
+      "isabelle": 996,
+      "kernel deletion": 4,
+      "lean": 803,
+      "no_project_prerequisite": 650,
+      "no_proof_input": 113,
+      "open": 3,
+      "outside fragment": 265,
+      "paired": 770,
+      "premise": 2461,
+      "record": 154,
+      "registered": 328,
+      "strengthened": 4,
+      "tested": 557,
+      "tested_inputs": 2194
+    },
+    "Theology": {
+      "additional_prior_witnesses": 0,
+      "countermodel": 13,
+      "fully_classified": 1,
+      "irredundant": 1,
+      "isabelle": 1,
+      "lean": 1,
+      "no_project_prerequisite": 0,
+      "no_proof_input": 0,
+      "paired": 1,
+      "premise": 13,
+      "registered": 0,
+      "strengthened": 0,
+      "tested": 1,
+      "tested_inputs": 13
+    }
+  },
+  "common_direct": 6425,
+  "comparison": {
+    "Isabelle only": 226,
+    "Lean only": 33,
+    "different outer counts": 817,
+    "multiple facts": 1
+  },
+  "constants": 51123,
+  "direct_by_author": {
+    "Aquinas -> Aquinas": 4367,
+    "Aquinas -> Theology": 1,
+    "Lombard -> Aquinas": 829,
+    "Lombard -> Lombard": 1048,
+    "Lombard -> Theology": 1,
+    "Suarez -> Suarez": 179
+  },
+  "facts": 135884,
+  "fields": {
+    "data": 199,
+    "law": 91,
+    "record": 2
+  },
+  "isabelle_direct": 6567,
+  "isabelle_named_facts": 33721,
+  "isabelle_reproofs": {
+    "inputs": {
+      "proved": 502
+    },
+    "statements": {
+      "proved": 385
+    }
+  },
+  "isabelle_with_helpers": 6656,
+  "lean_axioms": {
+    "none": 31913,
+    "propext": 564,
+    "propext, Classical.choice, Quot.sound": 577,
+    "propext, Quot.sound": 421
+  },
+  "lean_direct": 6549,
+  "lean_with_helpers": 6648,
+  "matched_with_helpers": 6516,
+  "oracle_generated": 902,
+  "registered_links": 5902,
+  "structures": 57
+}
